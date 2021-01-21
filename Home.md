@@ -9,3 +9,11 @@ For the 'meteocool' target in Xcode:
 5) Check if _Push Notifications_ entitlement is set
 6) Bump bundle build number +1
 7) (For non-Testflight Release: Bump version minor number)
+
+
+# Onboarding Accessilibity Test-Cases
+
+1) iPhone SE with Largest Font Size
+2) iPhone SE with Normal Font Size
+3) iPad with Normal Font Size
+4) iPad with Largest Font
