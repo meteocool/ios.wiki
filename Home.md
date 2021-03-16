@@ -7,7 +7,7 @@ For the 'meteocool' target in Xcode:
 3) Verify if this *one* app group is set for the target: `group.org.frcy.app.meteocool`
 4) Check if background modes has two capabilities set: *Location Updates* and *Remote Notifications*
 5) Check if _Push Notifications_ entitlement is set
-6) Bump bundle build number +1
+6) Bump bundle build number +1 (Main App, NotificationService, NotificationContent)
 7) (For non-Testflight Release: Bump version minor number)
 
 
